@@ -1,0 +1,80 @@
+/* Arc Current style: Swiss editorial finance tooling — ivory paper, ink navy, cobalt signal, restrained orange testnet warning. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-sans: "Manrope", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --primary: #2457d6;
+  --primary-foreground: #ffffff;
+  --background: #f4f1ea;
+  --foreground: #14213d;
+  --card: #ffffff;
+  --card-foreground: #14213d;
+  --popover: #ffffff;
+  --popover-foreground: #14213d;
+  --secondary: #e9e5dc;
+  --secondary-foreground: #14213d;
+  --muted: #e4dfd5;
+  --muted-foreground: #566078;
+  --accent: #dbe5ff;
+  --accent-foreground: #14213d;
+  --destructive: #b84920;
+  --destructive-foreground: #ffffff;
+  --border: rgba(20, 33, 61, 0.12);
+  --input: rgba(20, 33, 61, 0.15);
+  --ring: #2457d6;
+  --radius: 1rem;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Manrope", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, input { font: inherit; }
+button:not(:disabled), a[href] { cursor: pointer; }
+button:active { transform: scale(0.98); }
+::selection { background: rgba(36, 87, 214, 0.2); color: #14213d; }
+
+@media (prefers-reduced-motion: no-preference) {
+  a, button, input { transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease; }
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+}
